@@ -1,3 +1,10 @@
+## [0.8.24] - 2026-12-10
+
+### Dependencies
+- Extend PHPUnit compatibility through version 13.
+- Require Laravel Pint 1.30 or newer while retaining PHP 8.2 compatibility.
+- Resolve current compatible development dependencies in CI.
+
 # Changelog
 
 ## [0.8.15] - 2026-11-25
