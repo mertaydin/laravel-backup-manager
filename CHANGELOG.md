@@ -1,3 +1,10 @@
+## [0.8.25] - 2026-12-22
+
+### Security and maintenance
+- Add scheduled Composer vulnerability audits and a dedicated security workflow.
+- Add weekly Dependabot updates for Composer dependencies and GitHub Actions.
+- Pin CI actions to current immutable releases, including setup-php 2.41.0 and checkout v7.
+
 ## [0.8.24] - 2026-12-10
 
 ### Dependencies
